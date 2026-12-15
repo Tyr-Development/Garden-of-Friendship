@@ -54,7 +54,7 @@
     "verified_at": "2026-12-05T19:03:35Z"
   },
   "caller": "native-clean.yml",
-  "candidate_workflow_blob": "b7817b2086bba246d143d1141c34ce9084a8a488",
+  "candidate_workflow_blob": "4344ef592f5fa7fa5c1f9c720049ab34a136c8f4",
   "integrator_ids": [
     22598785
   ],
@@ -79,7 +79,7 @@
           "Classify exact candidate and verify full baseline"
         ],
         "workflow": "module-ci.yml",
-        "workflow_blob": "b7817b2086bba246d143d1141c34ce9084a8a488",
+        "workflow_blob": "4344ef592f5fa7fa5c1f9c720049ab34a136c8f4",
         "workflow_id": 437546383,
         "allowed_skipped_steps": [
           "Retain Markdown-only validation evidence",
